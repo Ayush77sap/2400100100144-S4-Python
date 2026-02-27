@@ -1,0 +1,2 @@
+
+print("modulo :",(x%y))

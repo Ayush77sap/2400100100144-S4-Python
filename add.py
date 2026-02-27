@@ -1,0 +1,6 @@
+x=int(input("Enter any number:"))
+y=int(input("Enter any number:"))
+print("Sum of two two number :",(x+y))
+print("sub of two two number :",(x-y))
+print("mul of two two number :",(x*y))
+print("div of two two number :",(x//y))
